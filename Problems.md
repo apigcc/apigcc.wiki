@@ -2,3 +2,7 @@
 2. 多个接口公用一个请求参数，如 add update，update 多一个id，解决方案是 自定义注释 @ignore ？
 3. postman脚本
 4. 哪些参数必传，哪些非必传
+5. 增加对jsonProperty的支持，解决字段名与参数名不一致的情况。
+6. 增加对JSR 303的支持，标注字段校验情况
+7. 对Spring内置对象ResponseEntity，ModelAndView，Model的支持。
+8. 生成的文档自动上传
