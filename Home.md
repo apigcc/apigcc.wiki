@@ -4,9 +4,9 @@ Python提出了一个方案，叫**docstring**，来试图解决这个问题。�
 
 **代码即文档**
 
-Apiggs是一个**非侵入**的RestDoc文档生成工具。工具通过分析代码和注释，获取文档信息，生成RestDoc文档。
+Apiggs是一个**非侵入**的RestDoc文档生成工具。工具通过分析代码和注释，获取文档信息，生成RestDoc文档。搭配少量注释Tag，能扩展更多功能。
 
-### 支持
+### 支持框架
 * Spring Mvc
 * JFinal (计划中)
 * Play (计划中)
