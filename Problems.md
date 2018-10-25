@@ -9,3 +9,4 @@
 9. 对公共响应码的支持 @responseCode
 10. 格式化的文档说明，写在Application的类注释，或者配置类注释，或者错误码类注释 @readme
 11. 某些controller不生成文档的功能
+12. 模拟数据的模拟值
