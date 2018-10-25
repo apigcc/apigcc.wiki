@@ -6,3 +6,4 @@
 6. 增加对JSR 303的支持，标注字段校验情况
 7. 对Spring内置对象ResponseEntity，ModelAndView，Model的支持。
 8. 生成的文档自动上传
+9. 对公共响应码的支持
